@@ -1,0 +1,143 @@
+{
+  "schema": "game-task/1.0",
+  "id": "B2-07492",
+  "title": "遗迹岛探索",
+  "language": "zh-CN",
+  "count": 1,
+  "genre": "开放世界探索",
+  "difficulty": "中等",
+  "version": "1.0.0",
+  "environment": {
+    "engine": "Cocos Creator 3.8.8",
+    "language": "TypeScript",
+    "target": "web-desktop",
+    "scene": "assets/Isle.scene",
+    "buildConfig": "web.json",
+    "node": "24.24.0",
+    "program": "Play.cjs",
+    "browser": "Edge",
+    "browserTest": "Playwright 1.62.1",
+    "network": "localhost only",
+    "worldSeeds": [
+      7492,
+      2850
+    ]
+  },
+  "partitions": {
+    "candidateInput": [
+      "Starter/",
+      "Docs/01-Brief.md",
+      "Docs/02-Run.md",
+      "Docs/03-Task.md"
+    ],
+    "referenceOnly": [
+      "Reference/",
+      "Web/Reference/"
+    ],
+    "evaluatorOnly": [
+      "Tests/",
+      "Evidence/",
+      "Docs/04-Agent.md",
+      "Docs/05-Acceptance.md",
+      "Docs/06-Iteration.md",
+      "Report.html",
+      "Web/Starter/",
+      "Play.cjs",
+      "Play.cmd",
+      "Test.cmd"
+    ],
+    "notices": [
+      "Docs/07-Rights.md",
+      "Licenses/",
+      "Docs/08-Data.md"
+    ]
+  },
+  "launch": {
+    "reference": "node Play.cjs",
+    "starter": "node Play.cjs --starter"
+  },
+  "evaluation": {
+    "rubric": "Docs/04-Agent.md",
+    "criteria": "Tests/expectations.json",
+    "cases": [
+      {
+        "id": "A01",
+        "requirement": "A01",
+        "maxPoints": 10
+      },
+      {
+        "id": "A02",
+        "requirement": "A02",
+        "maxPoints": 10
+      },
+      {
+        "id": "A09",
+        "requirement": "A09",
+        "maxPoints": 6
+      },
+      {
+        "id": "A05",
+        "requirement": "A05",
+        "maxPoints": 8
+      },
+      {
+        "id": "A03",
+        "requirement": "A03",
+        "maxPoints": 8
+      },
+      {
+        "id": "A04",
+        "requirement": "A04",
+        "maxPoints": 13
+      },
+      {
+        "id": "A07",
+        "requirement": "A07",
+        "maxPoints": 11
+      },
+      {
+        "id": "A05b",
+        "requirement": "A05",
+        "maxPoints": 6
+      },
+      {
+        "id": "A06",
+        "requirement": "A06",
+        "maxPoints": 15
+      },
+      {
+        "id": "A08",
+        "requirement": "A08",
+        "maxPoints": 13
+      }
+    ],
+    "candidate": "node Tests/browser.cjs --build <web-desktop> --out <empty-output>",
+    "ruleControl": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON Tests/behavior.mjs",
+    "pairedBaseline": "node Tests/reproduce.cjs",
+    "requiredScore": 100,
+    "exitCodes": {
+      "0": "all browser checks passed",
+      "1": "behavior below threshold",
+      "2": "page, infrastructure or startup fault"
+    },
+    "starter": {
+      "expected": "FAIL",
+      "expectedScore": 10,
+      "requiredStartup": "PASS",
+      "report": "Evidence/Starter/result.json"
+    },
+    "reference": {
+      "expected": "PASS",
+      "expectedScore": 100,
+      "report": "Evidence/Reference/result.json"
+    },
+    "evidence": "Evidence/index.json",
+    "normalLaunch": "Evidence/launch.json",
+    "ruleResults": "Evidence/behavior.json"
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "listing": "SHA256SUMS.txt",
+    "verify": "node Tests/verify.cjs"
+  }
+}
