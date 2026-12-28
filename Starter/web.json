@@ -1,0 +1,26 @@
+{
+  "platform": "web-desktop",
+  "name": "RuinIsleStarter",
+  "debug": false,
+  "sourceMaps": false,
+  "md5Cache": false,
+  "outputName": "web-desktop",
+  "startScene": "8bcb935e-3ebf-494a-b4b0-a4696d27578a",
+  "scenes": [
+    {
+      "url": "db://assets/Isle.scene",
+      "uuid": "8bcb935e-3ebf-494a-b4b0-a4696d27578a"
+    }
+  ],
+  "packages": {
+    "web-desktop": {
+      "resolution": {
+        "designWidth": 1280,
+        "designHeight": 720
+      },
+      "webDebugger": false
+    }
+  },
+  "mainBundleCompressionType": "merge_dep",
+  "engineModulesConfigKey": "defaultConfig"
+}

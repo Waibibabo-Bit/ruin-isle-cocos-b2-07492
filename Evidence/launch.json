@@ -1,0 +1,54 @@
+{
+  "schema": "isle-launch/1",
+  "node": "v24.24.0",
+  "started": "2026-12-28T14:15:20.238Z",
+  "runs": [
+    {
+      "project": "Reference",
+      "viewport": [
+        1152,
+        720
+      ],
+      "requests": 17,
+      "external": 0,
+      "consoleErrors": 0,
+      "separateBuildRoot": true,
+      "inspectAbsent": true,
+      "before": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物",
+      "canvas": {
+        "x": 0,
+        "y": 24,
+        "width": 1152,
+        "height": 648
+      },
+      "walk": "遗迹岛探索 风息草原 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物",
+      "afterR": "遗迹岛探索 南岸营地 遗物 0/3 返回营地  ·  已保留遗物",
+      "verdict": "PASS"
+    },
+    {
+      "project": "Starter",
+      "viewport": [
+        1152,
+        720
+      ],
+      "requests": 17,
+      "external": 0,
+      "consoleErrors": 0,
+      "separateBuildRoot": true,
+      "inspectAbsent": true,
+      "before": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务",
+      "canvas": {
+        "x": 0,
+        "y": 24,
+        "width": 1152,
+        "height": 648
+      },
+      "walk": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务",
+      "afterR": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务",
+      "verdict": "PASS"
+    }
+  ],
+  "browser": "159.0.4402.78",
+  "verdict": "PASS",
+  "end": "2026-12-28T14:15:29.280Z"
+}

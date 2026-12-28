@@ -1,0 +1,726 @@
+{
+  "schema": "isle-observation/1",
+  "start": "2026-12-28T14:13:53.787Z",
+  "end": "2026-12-28T14:14:06.648Z",
+  "engine": "3.8.8",
+  "node": "v24.24.0",
+  "playwright": "1.62.1",
+  "browser": "159.0.4402.78",
+  "viewport": [
+    1280,
+    760
+  ],
+  "passed": 1,
+  "total": 10,
+  "score": 10,
+  "verdict": "FAIL",
+  "faults": [],
+  "results": [
+    {
+      "id": "A01",
+      "points": 10,
+      "result": "PASS",
+      "expected": "进入实机 Web Desktop，角色与地形可见，HUD 0/3，未解锁，视口无裁切。",
+      "actual": {
+        "frame": {
+          "palette": 382,
+          "red": 692,
+          "jewels": [
+            false,
+            false,
+            false
+          ]
+        },
+        "width": 1280,
+        "height": 720,
+        "state": {
+          "x": 0,
+          "z": 12,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "A02",
+      "points": 10,
+      "result": "FAIL",
+      "expected": "方向键实移超过 1 m，相机跟随，松开后停止。",
+      "actual": {
+        "state": {
+          "x": 0,
+          "z": 10.06,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        1,
+        2
+      ],
+      "diagnosis": "Arrow movement or follow camera absent"
+    },
+    {
+      "id": "A09",
+      "points": 6,
+      "result": "FAIL",
+      "expected": "M 显示地图，暂停移动，Esc 关闭。",
+      "actual": {
+        "state": {
+          "x": 0.83,
+          "z": 10.06,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        2,
+        6
+      ],
+      "diagnosis": "Map did not pause, open or close"
+    },
+    {
+      "id": "A05",
+      "points": 8,
+      "result": "FAIL",
+      "expected": "0 枚时到祭坛按 E，显示还缺 3 枚，不能通关。",
+      "actual": {
+        "state": {
+          "x": 0.11,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        6,
+        8
+      ],
+      "diagnosis": "Cannot reach z=0 at (0.11,9), check path, collisions and input"
+    },
+    {
+      "id": "A03",
+      "points": 8,
+      "result": "FAIL",
+      "expected": "北侧岩石不可穿越，沿西路踏上木桥不落水。",
+      "actual": {
+        "state": {
+          "x": 0.11,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        8,
+        9
+      ],
+      "diagnosis": "North ridge should stop the player"
+    },
+    {
+      "id": "A04",
+      "points": 13,
+      "result": "FAIL",
+      "expected": "西侧取得潮汐遗物，第一格点亮，离开重访仍为 1。",
+      "actual": {
+        "state": {
+          "x": 0.11,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        9,
+        10
+      ],
+      "diagnosis": "Cannot reach z=4 at (0.11,9), check path, collisions and input"
+    },
+    {
+      "id": "A07",
+      "points": 11,
+      "result": "FAIL",
+      "expected": "主动重生和入水救援均回营地，保留 1 枚，提示可见。",
+      "actual": {
+        "state": {
+          "x": 0.11,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        10,
+        11
+      ],
+      "diagnosis": "Respawn must preserve one relic and refocus"
+    },
+    {
+      "id": "A05b",
+      "points": 6,
+      "result": "FAIL",
+      "expected": "东侧取得琥珀遗物，重生后 2/3，祭坛提示还缺 1 枚。",
+      "actual": {
+        "state": {
+          "x": 0.11,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        11,
+        12
+      ],
+      "diagnosis": "Cannot reach z=8 at (0.11,9), check path, collisions and input"
+    },
+    {
+      "id": "A06",
+      "points": 15,
+      "result": "FAIL",
+      "expected": "北峰集齐，远处 E 无效，重生保留解锁，近处 E 仅结算一次。",
+      "actual": {
+        "state": {
+          "x": 3,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        12,
+        13
+      ],
+      "diagnosis": "Cannot reach x=4 at (3,9), check path, collisions and input"
+    },
+    {
+      "id": "A08",
+      "points": 13,
+      "result": "FAIL",
+      "expected": "短按 T 不清档，长按恢复出生、0/3、锁定和可再次拾取。",
+      "actual": {
+        "state": {
+          "x": 3,
+          "z": 9,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+        }
+      },
+      "trace": [
+        13,
+        14
+      ],
+      "diagnosis": "Completion prerequisite missing or short tap cleared progress"
+    }
+  ],
+  "trace": [
+    {
+      "t": 3.79,
+      "screen": "01-home.png",
+      "sha256": "f348972d82092075942238e8a19f79480624c9ef56cf5e606ac845ef4cacaf64",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 4.47,
+      "key": "ArrowUp",
+      "action": "hold",
+      "ms": 480,
+      "state": {
+        "x": 0,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 5.05,
+      "key": "m",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 5.15,
+      "screen": "02-chart.png",
+      "sha256": "b7fed761eb506e8e28615a5634d0999c1f4951df77f2a8766bc6902730ce4cb3",
+      "state": {
+        "x": 0,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 5.48,
+      "key": "d",
+      "action": "hold",
+      "ms": 220,
+      "state": {
+        "x": 0.83,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 5.64,
+      "key": "Escape",
+      "action": "press",
+      "state": {
+        "x": 0.83,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 5.93,
+      "key": "a",
+      "action": "walk",
+      "axis": "x",
+      "goal": 0,
+      "state": {
+        "x": 0.11,
+        "z": 10.06,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 6.93,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 0,
+      "state": {
+        "x": 0.11,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 8.81,
+      "key": "w",
+      "action": "hold",
+      "ms": 1760,
+      "state": {
+        "x": 0.11,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 9.56,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 4,
+      "state": {
+        "x": 0.11,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 9.71,
+      "key": "r",
+      "action": "press",
+      "state": {
+        "x": 0.11,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 10.46,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 8,
+      "state": {
+        "x": 0.11,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 11.96,
+      "key": "d",
+      "action": "walk",
+      "axis": "x",
+      "goal": 4,
+      "state": {
+        "x": 3,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    },
+    {
+      "t": 12.51,
+      "key": "t",
+      "action": "hold",
+      "ms": 420,
+      "state": {
+        "x": 3,
+        "z": 9,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 营地走查   ·   待实现探索任务"
+      }
+    }
+  ]
+}

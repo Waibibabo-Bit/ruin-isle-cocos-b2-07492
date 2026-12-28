@@ -1,0 +1,111 @@
+{
+  "project": "Reference",
+  "version": "3.8.8",
+  "platform": "web-desktop",
+  "startedUTC": "2026-12-28T14:11:06.791Z",
+  "finishedUTC": "2026-12-28T14:12:30.296Z",
+  "preexistingCache": [],
+  "imported": true,
+  "index": true,
+  "builtFiles": 20,
+  "exitCode": 36,
+  "modules": [
+    "3d",
+    "base",
+    "custom-pipeline",
+    "gfx-webgl",
+    "gfx-webgl2",
+    "primitive",
+    "custom-pipeline-builtin-scripts"
+  ],
+  "scene": "db://assets/Isle.scene",
+  "typecheck": {
+    "version": "4.9.5",
+    "exitCode": 0
+  },
+  "warnings": [
+    "Editor OTA update check required sign-in; did not change the installed version.",
+    "Web plugin migration skipped for explicit settings without a plugin schema version.",
+    "Editor build statistics transport failed.",
+    "Worker termination recorded at debug level. Final editor exit and runtime checks listed separately."
+  ],
+  "sourceFiles": [
+    {
+      "file": "package.json",
+      "sha256": "62a9fae45313888bf64cb0cdb124e0cf6465f904d9a60cf7e35459ce2050fa20"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "8fe1b4755b246f93de271dbeb14b0fc40826fba2a9b5f75110767bc88e350113"
+    },
+    {
+      "file": "web.json",
+      "sha256": "6b0e4aec8e4b189ab46e30a2bb4b677db9120ab58d9890f42320c11f665d0b80"
+    },
+    {
+      "file": "assets/Atoll.ts",
+      "sha256": "bad9b2ea8f9a9eed601fe3f35190e22ab7146fe3b9f4d70af232476466c3c8ec"
+    },
+    {
+      "file": "assets/Atoll.ts.meta",
+      "sha256": "64a341d18b460010177a2d2017778e7437ef747b875a7163beec04c7afa54171"
+    },
+    {
+      "file": "assets/Chart.ts",
+      "sha256": "b52fb80622ff6774559a715740a897587c9440bf7da0bd1e71449677b9681b7c"
+    },
+    {
+      "file": "assets/Chart.ts.meta",
+      "sha256": "738214f191aabab167ba63b98d8e5df5a940a0e1c6e167f80f6070abdeb2c412"
+    },
+    {
+      "file": "assets/Chisel.ts",
+      "sha256": "638b445c6ff89f88a365a5b1ceb2c9358820411cd0d36af37a69e7cbbf31051f"
+    },
+    {
+      "file": "assets/Chisel.ts.meta",
+      "sha256": "80a445f71c53e0cb9d9e2795e2d56e61055895944184bb489eff697d99cd8464"
+    },
+    {
+      "file": "assets/Island.ts",
+      "sha256": "d73ba933bed8f7f45d22ac58e2b0acb26504ddd41d0cf49e854afdc8aeec1440"
+    },
+    {
+      "file": "assets/Island.ts.meta",
+      "sha256": "e8e031d64d2f1e919d33bff8840220e811886a4075f71a85d8aadf5a350d7246"
+    },
+    {
+      "file": "assets/Isle.scene",
+      "sha256": "4d35a52a13687a62dea887121031984884dda8a657f991c0b17d7a1d044d1236"
+    },
+    {
+      "file": "assets/Isle.scene.meta",
+      "sha256": "ba11aea6656b3b92de70cf958f233da8a9afb77ac1a95f8500406d2fba6e2e43"
+    },
+    {
+      "file": "assets/Voyage.ts",
+      "sha256": "afba623b7cce17095a351ab1e88d19704c411f81aa56c9e7486ed7a50c8ff796"
+    },
+    {
+      "file": "assets/Voyage.ts.meta",
+      "sha256": "8da7b4b77e686b48d14b95079323ff44e17444170987226e1e0f77a496046f1c"
+    },
+    {
+      "file": "build-templates/web-desktop/style.css",
+      "sha256": "47476a8021305ef0945090240886d4ace02186bf174d23a7d5c00f785742abf2"
+    },
+    {
+      "file": "settings/v2/packages/engine.json",
+      "sha256": "5c34f8424488ab9fe8cd50757dc44ea566ce2b5643f66bcaf677dbf889cb70ab"
+    },
+    {
+      "file": "settings/v2/packages/project.json",
+      "sha256": "7217f4682a253371b77e6d606b267cf7758033c9cdaeb1c97f05a2980a3f5488"
+    },
+    {
+      "file": "settings/v2/packages/scene.json",
+      "sha256": "c8cc749f4f7a251701ad300fe01dae10f915c4f6ec34200f34224a8e118e7c7f"
+    }
+  ],
+  "webContentMatchedBuild": true
+}

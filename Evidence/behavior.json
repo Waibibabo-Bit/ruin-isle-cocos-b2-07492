@@ -1,0 +1,77 @@
+{
+  "runtime": "v24.24.0",
+  "cases": [
+    {
+      "id": "A01",
+      "label": "spawn / empty / locked",
+      "result": "PASS"
+    },
+    {
+      "id": "A02",
+      "label": "walk / idle / diagonal / sprint",
+      "result": "PASS"
+    },
+    {
+      "id": "A03a",
+      "label": "solid blocks north shortcut",
+      "result": "PASS"
+    },
+    {
+      "id": "A03b",
+      "label": "water channel / bridge",
+      "result": "PASS"
+    },
+    {
+      "id": "A04",
+      "label": "every pickup is unique after walking away and back",
+      "result": "PASS"
+    },
+    {
+      "id": "A05",
+      "label": "deny with 0, 1 or 2 relics",
+      "result": "PASS"
+    },
+    {
+      "id": "A06a",
+      "label": "all six orders / range / activate once",
+      "result": "PASS"
+    },
+    {
+      "id": "A06b",
+      "label": "finish without voluntary rescue",
+      "result": "PASS"
+    },
+    {
+      "id": "A07a",
+      "label": "R preserves partial and full progress",
+      "result": "PASS"
+    },
+    {
+      "id": "A07b",
+      "label": "inlet rescue preserves relic",
+      "result": "PASS"
+    },
+    {
+      "id": "A07c",
+      "label": "outer coast rescue",
+      "result": "PASS"
+    },
+    {
+      "id": "A08a",
+      "label": "hold threshold / one reset per hold / replay",
+      "result": "PASS"
+    },
+    {
+      "id": "A08b",
+      "label": "reset during play",
+      "result": "PASS"
+    },
+    {
+      "id": "A09",
+      "label": "chart pauses motion / closes",
+      "result": "PASS"
+    }
+  ],
+  "passed": 14,
+  "total": 14
+}

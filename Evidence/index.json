@@ -1,0 +1,210 @@
+{
+  "Starter": [
+    {
+      "id": "A01",
+      "result": "PASS",
+      "trace": [
+        0,
+        1
+      ],
+      "frames": [
+        "01-home.png"
+      ]
+    },
+    {
+      "id": "A02",
+      "result": "FAIL",
+      "trace": [
+        1,
+        2
+      ],
+      "frames": []
+    },
+    {
+      "id": "A09",
+      "result": "FAIL",
+      "trace": [
+        2,
+        6
+      ],
+      "frames": [
+        "02-chart.png"
+      ]
+    },
+    {
+      "id": "A05",
+      "result": "FAIL",
+      "trace": [
+        6,
+        8
+      ],
+      "frames": []
+    },
+    {
+      "id": "A03",
+      "result": "FAIL",
+      "trace": [
+        8,
+        9
+      ],
+      "frames": []
+    },
+    {
+      "id": "A04",
+      "result": "FAIL",
+      "trace": [
+        9,
+        10
+      ],
+      "frames": []
+    },
+    {
+      "id": "A07",
+      "result": "FAIL",
+      "trace": [
+        10,
+        11
+      ],
+      "frames": []
+    },
+    {
+      "id": "A05b",
+      "result": "FAIL",
+      "trace": [
+        11,
+        12
+      ],
+      "frames": []
+    },
+    {
+      "id": "A06",
+      "result": "FAIL",
+      "trace": [
+        12,
+        13
+      ],
+      "frames": []
+    },
+    {
+      "id": "A08",
+      "result": "FAIL",
+      "trace": [
+        13,
+        14
+      ],
+      "frames": []
+    }
+  ],
+  "Reference": [
+    {
+      "id": "A01",
+      "result": "PASS",
+      "trace": [
+        0,
+        1
+      ],
+      "frames": [
+        "01-home.png"
+      ]
+    },
+    {
+      "id": "A02",
+      "result": "PASS",
+      "trace": [
+        1,
+        2
+      ],
+      "frames": []
+    },
+    {
+      "id": "A09",
+      "result": "PASS",
+      "trace": [
+        2,
+        6
+      ],
+      "frames": [
+        "02-chart.png"
+      ]
+    },
+    {
+      "id": "A05",
+      "result": "PASS",
+      "trace": [
+        6,
+        9
+      ],
+      "frames": [
+        "03-locked.png"
+      ]
+    },
+    {
+      "id": "A03",
+      "result": "PASS",
+      "trace": [
+        9,
+        13
+      ],
+      "frames": [
+        "04-bridge.png"
+      ]
+    },
+    {
+      "id": "A04",
+      "result": "PASS",
+      "trace": [
+        13,
+        17
+      ],
+      "frames": [
+        "05-tide.png"
+      ]
+    },
+    {
+      "id": "A07",
+      "result": "PASS",
+      "trace": [
+        17,
+        21
+      ],
+      "frames": [
+        "06-rescue.png"
+      ]
+    },
+    {
+      "id": "A05b",
+      "result": "PASS",
+      "trace": [
+        21,
+        27
+      ],
+      "frames": [
+        "07-amber.png"
+      ]
+    },
+    {
+      "id": "A06",
+      "result": "PASS",
+      "trace": [
+        27,
+        37
+      ],
+      "frames": [
+        "08-star.png",
+        "09-ready.png",
+        "10-lit.png"
+      ]
+    },
+    {
+      "id": "A08",
+      "result": "PASS",
+      "trace": [
+        37,
+        42
+      ],
+      "frames": [
+        "11-reset.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1475 @@
+{
+  "schema": "isle-observation/1",
+  "start": "2026-12-28T14:12:33.654Z",
+  "end": "2026-12-28T14:13:14.395Z",
+  "engine": "3.8.8",
+  "node": "v24.24.0",
+  "playwright": "1.62.1",
+  "browser": "159.0.4402.78",
+  "viewport": [
+    1280,
+    760
+  ],
+  "passed": 10,
+  "total": 10,
+  "score": 100,
+  "verdict": "PASS",
+  "faults": [],
+  "results": [
+    {
+      "id": "A01",
+      "points": 10,
+      "result": "PASS",
+      "expected": "进入实机 Web Desktop，角色与地形可见，HUD 0/3，未解锁，视口无裁切。",
+      "actual": {
+        "frame": {
+          "palette": 377,
+          "red": 697,
+          "jewels": [
+            false,
+            false,
+            false
+          ]
+        },
+        "width": 1280,
+        "height": 720,
+        "state": {
+          "x": 0,
+          "z": 12,
+          "camX": 0,
+          "camZ": 12,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+        }
+      },
+      "trace": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "A02",
+      "points": 10,
+      "result": "PASS",
+      "expected": "方向键实移超过 1 m，相机跟随，松开后停止。",
+      "actual": {
+        "moved": 2.6,
+        "camera": 2.59,
+        "state": {
+          "x": 0,
+          "z": 9.4,
+          "camX": 0,
+          "camZ": 9.4,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+        }
+      },
+      "trace": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A09",
+      "points": 6,
+      "result": "PASS",
+      "expected": "M 显示地图，暂停移动，Esc 关闭。",
+      "actual": {
+        "state": {
+          "x": 0,
+          "z": 9.4,
+          "camX": 0,
+          "camZ": 9.4,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+        }
+      },
+      "trace": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "A05",
+      "points": 8,
+      "result": "PASS",
+      "expected": "0 枚时到祭坛按 E，显示还缺 3 枚，不能通关。",
+      "actual": {
+        "state": {
+          "x": 0,
+          "z": 0.04,
+          "camX": 0,
+          "camZ": 0.08,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": true,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 日轮祭坛 遗物 0/3 祭坛沉睡中  ·  还缺 3 枚遗物"
+        }
+      },
+      "trace": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "A03",
+      "points": 8,
+      "result": "PASS",
+      "expected": "北侧岩石不可穿越，沿西路踏上木桥不落水。",
+      "actual": {
+        "state": {
+          "x": -9.97,
+          "z": 4,
+          "camX": -9.82,
+          "camZ": 4,
+          "count": 0,
+          "found": [
+            false,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 潮汐木桥 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+        }
+      },
+      "trace": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "A04",
+      "points": 13,
+      "result": "PASS",
+      "expected": "西侧取得潮汐遗物，第一格点亮，离开重访仍为 1。",
+      "actual": {
+        "frame": {
+          "palette": 359,
+          "red": 177,
+          "jewels": [
+            true,
+            false,
+            false
+          ]
+        },
+        "state": {
+          "x": -20.93,
+          "z": 4,
+          "camX": -20.56,
+          "camZ": 4,
+          "count": 1,
+          "found": [
+            true,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 0,
+          "label": "遗迹岛探索 潮汐石廊 遗物 1/3 寻访三处遗迹   ·   靠近拾取遗物"
+        }
+      },
+      "trace": [
+        13,
+        17
+      ]
+    },
+    {
+      "id": "A07",
+      "points": 11,
+      "result": "PASS",
+      "expected": "主动重生和入水救援均回营地，保留 1 枚，提示可见。",
+      "actual": {
+        "state": {
+          "x": 0,
+          "z": 12,
+          "camX": 0,
+          "camZ": 12,
+          "count": 1,
+          "found": [
+            true,
+            false,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 2,
+          "label": "遗迹岛探索 南岸营地 遗物 1/3 落水获救  ·  已保留遗物"
+        }
+      },
+      "trace": [
+        17,
+        21
+      ]
+    },
+    {
+      "id": "A05b",
+      "points": 6,
+      "result": "PASS",
+      "expected": "东侧取得琥珀遗物，重生后 2/3，祭坛提示还缺 1 枚。",
+      "actual": {
+        "frame": {
+          "palette": 277,
+          "red": 477,
+          "jewels": [
+            true,
+            true,
+            false
+          ]
+        },
+        "state": {
+          "x": 0,
+          "z": 0.12,
+          "camX": 0,
+          "camZ": 0.23,
+          "count": 2,
+          "found": [
+            true,
+            true,
+            false
+          ],
+          "near": true,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 0,
+          "rescues": 3,
+          "label": "遗迹岛探索 日轮祭坛 遗物 2/3 祭坛沉睡中  ·  还缺 1 枚遗物"
+        }
+      },
+      "trace": [
+        21,
+        27
+      ]
+    },
+    {
+      "id": "A06",
+      "points": 15,
+      "result": "PASS",
+      "expected": "北峰集齐，远处 E 无效，重生保留解锁，近处 E 仅结算一次。",
+      "actual": {
+        "frame": {
+          "palette": 325,
+          "red": 87,
+          "jewels": [
+            true,
+            true,
+            true
+          ]
+        },
+        "state": {
+          "x": 0,
+          "z": 0.05,
+          "camX": 0,
+          "camZ": 0.05,
+          "count": 3,
+          "found": [
+            true,
+            true,
+            true
+          ],
+          "near": true,
+          "ready": true,
+          "won": true,
+          "map": false,
+          "completions": 1,
+          "resets": 0,
+          "rescues": 4,
+          "label": "遗迹岛探索 日轮祭坛 遗物 3/3 已点亮"
+        }
+      },
+      "trace": [
+        27,
+        37
+      ]
+    },
+    {
+      "id": "A08",
+      "points": 13,
+      "result": "PASS",
+      "expected": "短按 T 不清档，长按恢复出生、0/3、锁定和可再次拾取。",
+      "actual": {
+        "frame": {
+          "palette": 380,
+          "red": 700,
+          "jewels": [
+            false,
+            false,
+            false
+          ]
+        },
+        "state": {
+          "x": 20.13,
+          "z": 8.11,
+          "camX": 19.58,
+          "camZ": 8.11,
+          "count": 1,
+          "found": [
+            false,
+            true,
+            false
+          ],
+          "near": false,
+          "ready": false,
+          "won": false,
+          "map": false,
+          "completions": 0,
+          "resets": 1,
+          "rescues": 0,
+          "label": "遗迹岛探索 琥珀林地 遗物 1/3 获得琥珀遗物  ·  1 / 3"
+        }
+      },
+      "trace": [
+        37,
+        42
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "t": 3.92,
+      "screen": "01-home.png",
+      "sha256": "b49c25214fc1c6c8d743c773e0da48a4e6083ee76619a44986a8b6227028ec74",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 4.64,
+      "key": "ArrowUp",
+      "action": "hold",
+      "ms": 480,
+      "state": {
+        "x": 0,
+        "z": 9.4,
+        "camX": 0,
+        "camZ": 9.68,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 5.4,
+      "key": "m",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 9.4,
+        "camX": 0,
+        "camZ": 9.4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": true,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 5.49,
+      "screen": "02-chart.png",
+      "sha256": "b2762260a0dd418e91cd327a998f47313e9af98d32f2f44b3aed6ce1af43469d",
+      "state": {
+        "x": 0,
+        "z": 9.4,
+        "camX": 0,
+        "camZ": 9.4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": true,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 5.83,
+      "key": "d",
+      "action": "hold",
+      "ms": 220,
+      "state": {
+        "x": 0,
+        "z": 9.4,
+        "camX": 0,
+        "camZ": 9.4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": true,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 5.98,
+      "key": "Escape",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 9.4,
+        "camX": 0,
+        "camZ": 9.4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 7.92,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 0,
+      "state": {
+        "x": 0,
+        "z": 0.04,
+        "camX": 0,
+        "camZ": 0.38,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": true,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 日轮祭坛 遗物 0/3 E   查看祭坛   ·   尚缺 3 枚"
+      }
+    },
+    {
+      "t": 8.07,
+      "key": "e",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 0.04,
+        "camX": 0,
+        "camZ": 0.15,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": true,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 日轮祭坛 遗物 0/3 祭坛沉睡中  ·  还缺 3 枚遗物"
+      }
+    },
+    {
+      "t": 8.2,
+      "screen": "03-locked.png",
+      "sha256": "17218ba0fa4dde468f1aa7fd7c641cbe9928df116d29939c9c6085eae64afba3",
+      "state": {
+        "x": 0,
+        "z": 0.04,
+        "camX": 0,
+        "camZ": 0.08,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": true,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 日轮祭坛 遗物 0/3 祭坛沉睡中  ·  还缺 3 枚遗物"
+      }
+    },
+    {
+      "t": 10.08,
+      "key": "w",
+      "action": "hold",
+      "ms": 1760,
+      "state": {
+        "x": 0,
+        "z": -6.08,
+        "camX": 0,
+        "camZ": -6.07,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 祭坛沉睡中  ·  还缺 3 枚遗物"
+      }
+    },
+    {
+      "t": 12.13,
+      "key": "s",
+      "action": "walk",
+      "axis": "z",
+      "goal": 4,
+      "state": {
+        "x": 0,
+        "z": 4,
+        "camX": 0,
+        "camZ": 3.66,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 日轮祭坛 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 14.13,
+      "key": "a",
+      "action": "walk",
+      "axis": "x",
+      "goal": -10,
+      "state": {
+        "x": -9.97,
+        "z": 4,
+        "camX": -9.59,
+        "camZ": 4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐木桥 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 14.23,
+      "screen": "04-bridge.png",
+      "sha256": "3f760b52892842c4896419eb567eb89a8238e4f2d043a934d5e648f4579bd470",
+      "state": {
+        "x": -9.97,
+        "z": 4,
+        "camX": -9.82,
+        "camZ": 4,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐木桥 遗物 0/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 16.46,
+      "key": "a",
+      "action": "walk",
+      "axis": "x",
+      "goal": -21,
+      "state": {
+        "x": -20.98,
+        "z": 4,
+        "camX": -20.61,
+        "camZ": 4,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐石廊 遗物 1/3 获得潮汐遗物  ·  1 / 3"
+      }
+    },
+    {
+      "t": 16.56,
+      "screen": "05-tide.png",
+      "sha256": "feda85b3ca66eae4dcb44b7099f4bf9a972b9d12899bd8759ab5864f2f1375ef",
+      "state": {
+        "x": -20.98,
+        "z": 4,
+        "camX": -20.82,
+        "camZ": 4,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐石廊 遗物 1/3 获得潮汐遗物  ·  1 / 3"
+      }
+    },
+    {
+      "t": 17.53,
+      "key": "d",
+      "action": "walk",
+      "axis": "x",
+      "goal": -17,
+      "state": {
+        "x": -16.92,
+        "z": 4,
+        "camX": -17.24,
+        "camZ": 4,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐石廊 遗物 1/3 获得潮汐遗物  ·  1 / 3"
+      }
+    },
+    {
+      "t": 18.39,
+      "key": "a",
+      "action": "walk",
+      "axis": "x",
+      "goal": -21,
+      "state": {
+        "x": -20.93,
+        "z": 4,
+        "camX": -20.56,
+        "camZ": 4,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 0,
+        "label": "遗迹岛探索 潮汐石廊 遗物 1/3 寻访三处遗迹   ·   靠近拾取遗物"
+      }
+    },
+    {
+      "t": 18.55,
+      "key": "r",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 1,
+        "label": "遗迹岛探索 南岸营地 遗物 1/3 返回营地  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 19.41,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 8,
+      "state": {
+        "x": 0,
+        "z": 8.1,
+        "camX": 0,
+        "camZ": 8.43,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 1,
+        "label": "遗迹岛探索 风息草原 遗物 1/3 返回营地  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 21.16,
+      "action": "walk into inlet",
+      "key": "a",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 2,
+        "label": "遗迹岛探索 南岸营地 遗物 1/3 落水获救  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 21.26,
+      "screen": "06-rescue.png",
+      "sha256": "f8ba63d8694cc8c9cfcc32f0a9ce5fd4575ab431758974b801bb882df16bf24b",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 2,
+        "label": "遗迹岛探索 南岸营地 遗物 1/3 落水获救  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 22.14,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 8,
+      "state": {
+        "x": 0,
+        "z": 8.03,
+        "camX": 0,
+        "camZ": 8.35,
+        "count": 1,
+        "found": [
+          true,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 2,
+        "label": "遗迹岛探索 风息草原 遗物 1/3 落水获救  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 24.61,
+      "key": "d",
+      "action": "run",
+      "axis": "x",
+      "goal": 20,
+      "state": {
+        "x": 19.96,
+        "z": 8.03,
+        "camX": 19.48,
+        "camZ": 8.03,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 2,
+        "label": "遗迹岛探索 琥珀林地 遗物 2/3 获得琥珀遗物  ·  2 / 3"
+      }
+    },
+    {
+      "t": 24.73,
+      "screen": "07-amber.png",
+      "sha256": "080ee94f3352a7199cfdb0831cf4eef2a4c9cac6719e93ad68c4e1be66ce136f",
+      "state": {
+        "x": 19.96,
+        "z": 8.03,
+        "camX": 19.77,
+        "camZ": 8.03,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 2,
+        "label": "遗迹岛探索 琥珀林地 遗物 2/3 获得琥珀遗物  ·  2 / 3"
+      }
+    },
+    {
+      "t": 24.98,
+      "key": "r",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 南岸营地 遗物 2/3 返回营地  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 27.38,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 0,
+      "state": {
+        "x": 0,
+        "z": 0.12,
+        "camX": 0,
+        "camZ": 0.49,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": true,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 日轮祭坛 遗物 2/3 E   查看祭坛   ·   尚缺 1 枚"
+      }
+    },
+    {
+      "t": 27.53,
+      "key": "e",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 0.12,
+        "camX": 0,
+        "camZ": 0.23,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": true,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 日轮祭坛 遗物 2/3 祭坛沉睡中  ·  还缺 1 枚遗物"
+      }
+    },
+    {
+      "t": 28.42,
+      "key": "d",
+      "action": "walk",
+      "axis": "x",
+      "goal": 4,
+      "state": {
+        "x": 4.01,
+        "z": 0.12,
+        "camX": 3.67,
+        "camZ": 0.12,
+        "count": 2,
+        "found": [
+          true,
+          true,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 日轮祭坛 遗物 2/3 祭坛沉睡中  ·  还缺 1 枚遗物"
+      }
+    },
+    {
+      "t": 31.18,
+      "key": "w",
+      "action": "run",
+      "axis": "z",
+      "goal": -22,
+      "state": {
+        "x": 4.01,
+        "z": -22.43,
+        "camX": 4.01,
+        "camZ": -21.88,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": false,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 星辉峰顶 遗物 3/3 获得星辉遗物  ·  返回日轮祭坛"
+      }
+    },
+    {
+      "t": 31.33,
+      "key": "e",
+      "action": "press",
+      "state": {
+        "x": 4.01,
+        "z": -22.43,
+        "camX": 4.01,
+        "camZ": -22.26,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": false,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 星辉峰顶 遗物 3/3 靠近日轮祭坛后按 E"
+      }
+    },
+    {
+      "t": 31.46,
+      "screen": "08-star.png",
+      "sha256": "97c2c102ddefc84a7519d1d1055557ecf108e1738e76691a6fe45b6cc14f2d39",
+      "state": {
+        "x": 4.01,
+        "z": -22.43,
+        "camX": 4.01,
+        "camZ": -22.37,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": false,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 3,
+        "label": "遗迹岛探索 星辉峰顶 遗物 3/3 靠近日轮祭坛后按 E"
+      }
+    },
+    {
+      "t": 31.71,
+      "key": "r",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": false,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 南岸营地 遗物 3/3 返回营地  ·  已保留遗物"
+      }
+    },
+    {
+      "t": 34.14,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 0,
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.37,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 E   点亮日轮祭坛"
+      }
+    },
+    {
+      "t": 34.23,
+      "screen": "09-ready.png",
+      "sha256": "61d829ae9809b6d7850a6c16a3a10eacf17c60ef8c2bed54b73308b1b9fa9b3f",
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.21,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 E   点亮日轮祭坛"
+      }
+    },
+    {
+      "t": 34.39,
+      "key": "e",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.1,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": true,
+        "map": false,
+        "completions": 1,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 已点亮"
+      }
+    },
+    {
+      "t": 34.54,
+      "key": "e",
+      "action": "press",
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.07,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": true,
+        "map": false,
+        "completions": 1,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 已点亮"
+      }
+    },
+    {
+      "t": 34.98,
+      "screen": "10-lit.png",
+      "sha256": "12211b2dc2cef8f0213b6dae89dcb1cdd6cc2843eab83418521157fa994a772e",
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.05,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": true,
+        "map": false,
+        "completions": 1,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 已点亮"
+      }
+    },
+    {
+      "t": 35.53,
+      "key": "t",
+      "action": "hold",
+      "ms": 420,
+      "state": {
+        "x": 0,
+        "z": 0.05,
+        "camX": 0,
+        "camZ": 0.05,
+        "count": 3,
+        "found": [
+          true,
+          true,
+          true
+        ],
+        "near": true,
+        "ready": true,
+        "won": true,
+        "map": false,
+        "completions": 1,
+        "resets": 0,
+        "rescues": 4,
+        "label": "遗迹岛探索 日轮祭坛 遗物 3/3 已点亮"
+      }
+    },
+    {
+      "t": 36.93,
+      "key": "t",
+      "action": "hold through reset",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 1,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 新旅程开始  ·  遗物已复位"
+      }
+    },
+    {
+      "t": 37.03,
+      "screen": "11-reset.png",
+      "sha256": "03683d945c6d7197b36882b8f870334b6bffbcab66d1358bd0535b6dcc404a26",
+      "state": {
+        "x": 0,
+        "z": 12,
+        "camX": 0,
+        "camZ": 12,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 1,
+        "rescues": 0,
+        "label": "遗迹岛探索 南岸营地 遗物 0/3 新旅程开始  ·  遗物已复位"
+      }
+    },
+    {
+      "t": 37.93,
+      "key": "w",
+      "action": "walk",
+      "axis": "z",
+      "goal": 8,
+      "state": {
+        "x": 0,
+        "z": 8.11,
+        "camX": 0,
+        "camZ": 8.48,
+        "count": 0,
+        "found": [
+          false,
+          false,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 1,
+        "rescues": 0,
+        "label": "遗迹岛探索 风息草原 遗物 0/3 新旅程开始  ·  遗物已复位"
+      }
+    },
+    {
+      "t": 40.4,
+      "key": "d",
+      "action": "run",
+      "axis": "x",
+      "goal": 20,
+      "state": {
+        "x": 20.13,
+        "z": 8.11,
+        "camX": 19.58,
+        "camZ": 8.11,
+        "count": 1,
+        "found": [
+          false,
+          true,
+          false
+        ],
+        "near": false,
+        "ready": false,
+        "won": false,
+        "map": false,
+        "completions": 0,
+        "resets": 1,
+        "rescues": 0,
+        "label": "遗迹岛探索 琥珀林地 遗物 1/3 获得琥珀遗物  ·  1 / 3"
+      }
+    }
+  ]
+}

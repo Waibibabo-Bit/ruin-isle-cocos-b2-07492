@@ -1,0 +1,11 @@
+{
+  "name": "ruin-isle-evaluator",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
