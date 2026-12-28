@@ -1,0 +1,45 @@
+name: Expand verified delivery archive
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/expand-delivery.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate archive and expand exact delivery tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=RuinIsle-B2-07492-Cocos388-v1.0.zip
+          echo "20d3c90fdd8b49e5c2d51ab63b50d35e5751c14f81365785dddfd58fe549ae78  $archive" | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import zipfile, tempfile, shutil, hashlib
+          z = Path('RuinIsle-B2-07492-Cocos388-v1.0.zip')
+          names = []
+          with zipfile.ZipFile(z) as f, tempfile.TemporaryDirectory() as t:
+              for x in f.infolist():
+                  p = PurePosixPath(x.filename)
+                  assert not p.is_absolute() and '..' not in p.parts and p.parts[0] == 'RuinIsle-B2-07492'
+                  if not x.is_dir(): names.append(x.filename)
+              assert len(names) == 124 and len(set(names)) == 124
+              f.extractall(t)
+              root = Path(t) / 'RuinIsle-B2-07492'
+              rows = (root/'SHA256SUMS.txt').read_text(encoding='utf-8').splitlines()
+              assert len(rows) == 123
+              for line in rows:
+                  sha, path = line.split('  ',1)
+                  assert hashlib.sha256((root/path).read_bytes()).hexdigest() == sha
+              shutil.copytree(root, '.', dirs_exist_ok=True)
+              print('Verified 123 manifest entries; expanded 124 exact files.')
+          PY
+          git config user.name 'RuinIsle Delivery'
+          git config user.email 'delivery@users.noreply.github.com'
+          git add -- Docs Evidence Licenses Reference Starter Tests Web README.md Report.html Play.cjs Play.cmd Test.cmd SHA256SUMS.txt manifest.json
+          git commit -m 'Publish complete Cocos project and reproducible verification files'
+          git push origin HEAD:main
